@@ -3,7 +3,7 @@
  "package": "juliapkg",
  "version": "1.0.0",
  "title": "مكتبة juliapkg للغة APL",
- "description": "مكتبة juliapkg للغة APL. كلمات عربية للغة APL تلف حزمة juliapkg.",
+ "description": "إدارة إصدارات Julia وحزمها بأسماء عربية: إيجاد التثبيت واختيار الإصدار.",
  "entry": "juliapkg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
